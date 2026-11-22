@@ -11,5 +11,10 @@ Rebase it onto upstream `main` to re-pin.
   names a level. Reason: owner, 2026-11-04, to save tokens.
 - `council`: default members are Claude Opus, GPT Sol and GPT Astra (owner,
   2026-11-04), replacing "one flagship per provider".
+- `council`: the brief carries caria's rule against reading `~/.config/caria/*.env`
+  names (source factory.env only as written, list vault names with
+  `bun run cai secret list --no-usernames`). Reason: a delegate may run outside a
+  caria checkout, never loads its `AGENTS.md`, and reading decoy env files
+  triggers canaries (caria#3219, from the supervisor skill's rule).
 
 Not installed, with reasons: `agent-skills/DECISIONS.md`.

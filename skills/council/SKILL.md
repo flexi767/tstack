@@ -21,7 +21,16 @@ In T3 Code, use `orchestrator_capabilities` to resolve the models, then
 the harness's subagent tools. If a council
 member is unavailable, report it instead of substituting.
 
-Give each delegate the request and relevant context. For review or feedback,
+Give each delegate the request and relevant context. When the brief gives a
+delegate a way to use `~/.config/caria/*.env`, or whenever it might reach for
+one, carry these lines in it word for word:
+
+> Source `~/.config/caria/factory.env` only as written in this brief. Never
+> read, `cat`, `cut`, `awk` or `grep` it to list its variable names: those
+> files hold secrets, and reading decoys triggers canaries. For vault names run
+> `bun run cai secret list --no-usernames`.
+
+A delegate may run outside a caria checkout and never load its `AGENTS.md`. For review or feedback,
 keep their work read-only. Delegates do not run test suites, builds,
 typecheck, type-aware lint, or local models: the host allows one heavy command
 at a time. Run the relevant checks yourself before each round and put the
