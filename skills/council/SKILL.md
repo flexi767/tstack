@@ -13,9 +13,8 @@ and explore new ideas, skip fixes to code being replaced.
 Bring in four delegates to help with the user's request, usually for review
 or feedback, at medium reasoning effort unless the user names another level.
 If the user's instructions name council members, use those. Otherwise the
-council is Claude Opus (latest), GPT Sol (latest), GPT Astra (latest) and
-Gemini Neon (latest, on the Antigravity provider); the two GPT members share a
-provider, and that is intended.
+council is Claude Opus (latest), GPT Sol (latest), DeepSeek (latest Pro, on the
+OpenCode provider) and Gemini Neon (latest, on the Antigravity provider).
 
 In T3 Code, use `orchestrator_capabilities` to resolve the models, then
 `delegate_task` to start one delegate per model in parallel. Elsewhere, use
@@ -63,7 +62,7 @@ Rounds: 2
 | --- | --- | --- |
 | Claude Opus | 7/10 | 9/10 |
 | GPT Sol | 8/10 | 10/10 |
-| GPT Astra | 7/10 | 9/10 |
+| DeepSeek Pro | 7/10 | 9/10 |
 | Gemini Neon | 8/10 | 9/10 |
 ```
 
